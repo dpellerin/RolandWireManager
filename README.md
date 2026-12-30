@@ -1,4 +1,4 @@
-# RolandWireManager
+# roland-wire-manager
 
 A 3D-printable, tool-free wire management clamp for classic **38 mm (1.5") fluted Roland electronic drum rack tubes**.
 
@@ -22,7 +22,7 @@ No screws, no metal pins, no springs, no zip ties, and **no print supports** —
 
 ## Repository Files
 
-> **Quick download:** Grab ready-to-print `.3mf` files directly from the [latest GitHub Release](https://github.com/dpellerin/RolandWireManager/releases/latest).
+> **Quick download:** Grab ready-to-print `.3mf` files directly from the [latest GitHub Release](https://github.com/dpellerin/roland-wire-manager/releases/latest).
 
 | File | Description |
 |---|---|
