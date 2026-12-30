@@ -22,6 +22,8 @@ No screws, no metal pins, no springs, no zip ties, and **no print supports** —
 
 ## Repository Files
 
+> **Quick download:** Grab ready-to-print `.3mf` files directly from the [latest GitHub Release](https://github.com/dpellerin/RolandWireManager/releases/latest).
+
 | File | Description |
 |---|---|
 | [`models/3mf/roland_wire_clamp_38mm_print_plate.3mf`](models/3mf/roland_wire_clamp_38mm_print_plate.3mf) | **Recommended print file:** all 3 parts laid flat on `Z = 0` with `10 mm` spacing |
@@ -73,3 +75,11 @@ Key parameters at the top of [`cad/generate_clip.py`](cad/generate_clip.py):
 - `CLEAR` (`0.22` mm) — radial clearance for the top C-socket barrel and bottom J-hook hinge.
 
 Pass `--skip-previews` to export only `.3mf` and `.step` files without regenerating the images in `docs/`.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+## Disclaimer
+
+Roland and V-Drums are registered trademarks of Roland Corporation. This is an independent community project and is not affiliated with or endorsed by Roland Corporation.
